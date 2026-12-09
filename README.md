@@ -116,3 +116,13 @@ ChatGPT was used to identify and resolve coding errors and debug runtime issues.
 ## 11. Conclusion
 
 The combination of pretrained image features, face-focused analysis, regression techniques and ensemble learning significantly improved age estimation performance. The final model reduced the validation RMSE from 6.724300 to 4.591022, demonstrating an improvement of approximately 31.73%.
+## 12. Kaggle Leaderboard Results
+
+- Public Leaderboard Rank: 10
+- Public Leaderboard RMSE: 4.93
+- Best Local Validation RMSE: 4.591022
+- Average Cross-Validation RMSE: 4.639788
+
+### Leaderboard Evidence
+
+![Kaggle Leaderboard](leaderboard_score.png)
